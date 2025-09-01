@@ -1,6 +1,7 @@
 @font-face { font-family: Norse-Bold; src: url(Norse-Bold.otf); }
 body{
     display: flex;
+    margin: 0;
 }
 .container_1{
     width: 35vw;
@@ -30,6 +31,8 @@ body{
     width:65vw;
     height: 100vh;
     background-color: blue;
+    display: flex;
+    flex-direction: column;
 }
 .Wording_1{
  background-color: rgb(243, 243, 243);
@@ -72,4 +75,35 @@ label{
 }
 input{
     margin-bottom: 10px;
+    border-color: #E5E7EB;
+    border-radius: 5px;
 }
+input:invalid{
+    border-color: red;
+}
+input:focus{
+    border-color: blue;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);   
+}
+.Wording_3{
+    background-color: rgb(243, 243, 243);
+    flex-grow: 1;
+    padding-left: 20px;
+    padding-top: 20px;
+}
+button{
+    background-color: #596D48;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+       font-family: sans-serif;
+    font-weight: bold;
+}
+.Wording_3 p{
+    font-family: sans-serif;
+    font-weight: bold;
+}
+.Wording_3 span{
+    color: #596D48;
+}
+
