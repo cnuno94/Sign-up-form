@@ -1,3 +1,75 @@
-p {
-    
+@font-face { font-family: Norse-Bold; src: url(Norse-Bold.otf); }
+body{
+    display: flex;
+}
+.container_1{
+    width: 35vw;
+    height: 100vh;
+    background-image: url(flowers.avif);
+    background-size: cover;
+}
+.logo p{
+    font-family: Norse-Bold;
+    color: white;
+    font-size: 50px;
+    margin: 0;
+}
+.logo img{
+    width: 50px;
+    height: 75px;
+}
+.logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 135px;
+    padding: 5px;
+    background-color: rgba(21, 21, 21, 0.664);
+}
+.container_2{
+    width:65vw;
+    height: 100vh;
+    background-color: blue;
+}
+.Wording_1{
+ background-color: rgb(243, 243, 243);
+ padding-top:90px;
+ padding-bottom: 30px;
+ padding-left: 20px;
+}
+.Wording_1 p{
+    margin: 0;
+    padding-top:20px;
+    font-family: sans-serif;
+    font-weight: bold;
+}
+.Wording_1 span{
+    font-style: italic;
+}
+.Wording_2{
+    padding-left: 20px;
+    background-color: white;
+}
+.Wording_2 p{
+    margin: 0;
+    padding-top:20px;
+    font-family: sans-serif;
+    font-weight: bold;
+}
+form{
+    display: flex;
+    padding-top: 10px;
+    padding-bottom: 20px;
+    gap: 30px;
+}
+.form_1{
+    display: flex;
+    flex-direction: column;
+}
+label{
+    font-size: 10px;
+    font-family: sans-serif;
+}
+input{
+    margin-bottom: 10px;
 }
